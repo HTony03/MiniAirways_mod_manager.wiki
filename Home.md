@@ -32,7 +32,7 @@ github请见：https://github.com/HTony03/MiniAirways_mod_manager/releases
 - loggerjava
 安装完成后，直接将MiniAirways_mod_manager.py放置迷你空管所在文件夹内，打开即可。
 
-_**# Cautions**_
+# _**Cautions**_
 当前版本下，并未使用log记录程序状态，如在使用过程中遇到问题，请_**完整截图**_您的使用窗口，以便于mod定位于处理。
 
 遇到程序错误，请在QQ群内@HTony03 或 在github上发布issue，**_同时附上软件截图_**。
