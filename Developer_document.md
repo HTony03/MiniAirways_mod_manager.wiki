@@ -1,7 +1,13 @@
 # 可被识别的zip格式
 当前版本下，管理器可识别的zip格式如下：
 ![zip样式](https://github.com/HTony03/MiniAirways_mod_manager/assets/80151962/71be9703-964c-41bc-93f8-aefb35cf5f17)
+
+zip样式
+
 ![meta-inf.json中的数据](https://github.com/HTony03/MiniAirways_mod_manager/assets/80151962/1dfd40a4-d293-403a-808d-6ad891ee9cdc)
+
+meta-inf.json中的数据
+
 meta-inf.json的数据有：
 - "name"：mod名称
 - "ver"：mod版本（可选，暂无用处）
