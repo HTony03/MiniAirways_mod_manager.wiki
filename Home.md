@@ -1,38 +1,39 @@
 Welcome to the MiniAirways_mod_manager wiki!
 
-## What is MiniAirways_mod_manager？
-这个mod管理器（又称作MiniAirways_mod_manager）诣在管理迷你空管游戏中最新添加的功能：mod
+# What is MiniAirways_mod_manager?
+This mod manager (also known as MiniAirways_mod_manager) aims to manage the latest added feature in the Mini Airways game: mods.
 
-本管理器可以做到管理mod的最基本功能：
+The manager can achieve the most basic functions of managing mods:
 - del/add mod
 - active/disable mod
-- 查询mod列表
+- Query mod list
+# How to use it?
+You can download the latest release from the official QQ group/GitHub release .
 
-# How to use it？
-可以从迷你空管的官方测试群/github中下载最新的release
+There are zip and py versions, corresponding to whether you have installed python on your computer or not.
 
-分别有zip版本与py版本，分别对应本机未安装/已安装python。
+Please ensure that you have installed the BepInEx mod support library before using it.
 
-请确保您在使用前安装了BepInEx mod支持库。
+You can find the GitHub at: https://github.com/HTony03/MiniAirways_mod_manager/releases
 
-github请见：https://github.com/HTony03/MiniAirways_mod_manager/releases
-### 1.未安装python
-下载mod管理器zip包，打开。
+### 1. Without python installed
+Download the mod manager zip package and open it.
 
-可以找到两个文件/文件夹，分别为：
+You can find two files/folders, which are:
 ![image](https://github.com/HTony03/MiniAirways_mod_manager/assets/80151962/36a90f87-49b4-4b6b-9b48-2b71b5376f53)
-将这两个文件直接解压到迷你空管所在的文件夹内
+Directly unzip these two files into the folder where Mini Airways is located.
 ![image](https://github.com/HTony03/MiniAirways_mod_manager/assets/80151962/6c84d1e5-90f7-403d-8c9a-c7969ef6dd33)
-双击打开MiniAirways_mod_manager.exe即可。
-### 2.已安装python
-使用前，请确保您已安装了以下的库：
+Double-click to open MiniAirways_mod_manager.exe.
+
+### 2. With python installed
+Before using, please ensure that you have installed the following libraries:
 - json
 - zipfile
 - platform
 - loggerjava
-安装完成后，直接将MiniAirways_mod_manager.py放置迷你空管所在文件夹内，打开即可。
+After installation, directly place MiniAirways_mod_manager.py in the folder where Mini Airways is located and open it.
 
-# _**Cautions**_
-当前版本下，并未使用log记录程序状态，如在使用过程中遇到问题，请_**完整截图**_您的使用窗口，以便于mod定位于处理。
+# **_Cautions_**
+In the current version, no log is used to record the program status. If you encounter any problems during use, please take _**a complete screenshot of your usage window**_ to facilitate mod positioning and handling.
 
-遇到程序错误，请在QQ群内@HTony03 或 在github上发布issue，**_同时附上软件截图_**。
+In case of program errors, please @HTony03 in the QQ group or post an issue on GitHub, _**along with a screenshot of the software**_.
