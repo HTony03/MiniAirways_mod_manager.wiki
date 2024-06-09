@@ -1,32 +1,33 @@
-# 可被识别的zip格式
-当前版本下，管理器可识别的zip格式如下：
+# Recognizable ZIP Format
+In the current version, the manager recognizes the following ZIP format:
 ![zip样式](https://github.com/HTony03/MiniAirways_mod_manager/assets/80151962/71be9703-964c-41bc-93f8-aefb35cf5f17)
 
-zip样式
+ZIP Style
 
 ![meta-inf.json中的数据](https://github.com/HTony03/MiniAirways_mod_manager/assets/80151962/1dfd40a4-d293-403a-808d-6ad891ee9cdc)
 
-meta-inf.json中的数据
+Data in meta-inf.json
 
-meta-inf.json的数据有：
-- "name"：mod名称
-- "ver"：mod版本（可选，暂无用处）
-- "desc"：mod介绍/说明
-- "file_name"：mod对应的.dll文件名称
-- "dependencies"：mod的前置mod
-### "dependencies"部分样式：
+The data in meta-inf.json includes:
+- "name": Name of the mod
+- "ver": Version of the mod (optional, currently not used)
+- "desc": Description/introduction of the mod
+- "file_name": Name of the .dll file corresponding to the mod
+- "dependencies": Pre-requisite mods for the mod
+### Style of the "dependencies" section
 ```json
 "dependencies": [
       {
-        "name": "<前置mod名称>",
-        "file": "<前置mod对应的文件>"
+        "name": "<dependence_mod_name>",
+        "file": "<the_file_name_of_the_dependence>"
       }
 ]
 ```
+If there are no dependencies:
 ```json
 "dependencies": 0
 ```
-### meta-inf.json样例：
+### Sample of meta-inf.json
 ```json
 {
     "name": "AircraftRouteDisplayMod",
@@ -48,3 +49,5 @@ meta-inf.json的数据有：
     ]
   }
 ```
+
+
