@@ -15,9 +15,9 @@ github请见：https://github.com/HTony03/MiniAirways_mod_manager/releases
 ### 1.未安装python
 下载mod管理器zip包，打开。
 可以找到两个文件/文件夹，分别为：
-![图片](https://docimg4.docs.qq.com/image/AgAACvFWQfpETesjBkpNgJFJrsFSwwvm.png?w=1441&h=621)
+![image](https://github.com/HTony03/MiniAirways_mod_manager/assets/80151962/36a90f87-49b4-4b6b-9b48-2b71b5376f53)
 将这两个文件直接解压到迷你空管所在的文件夹内
-![图片](https://docimg10.docs.qq.com/image/AgAACvFWQfoH2ypQqRFCdKSHW28gQVut.png?w=1116&h=922)
+![image](https://github.com/HTony03/MiniAirways_mod_manager/assets/80151962/6c84d1e5-90f7-403d-8c9a-c7969ef6dd33)
 双击打开MiniAirways_mod_manager.exe即可。
 ### 2.已安装python
 使用前，请确保您已安装了以下的库：
