@@ -1,5 +1,5 @@
-# 使用者文档
-当前版本可使用的管理器指令有：
+The currently available manager commands in this version are:
+
 - addmod
 - delmod
 - enablemod
@@ -10,67 +10,77 @@
 - loadfromdisc
 - help
 - exit
-#### addmod
-添加一个mod
+### addmod
+Adds a mod.
 
-使用时，会要求输入下载的zip路径。
+When used, it will prompt you to enter the path of the downloaded zip file.
 
-___**请保证zip是按照管理器可读样式（see developer's document）**___
+_**Please ensure that the zip is in the readable format for the manager (see developer's document).**_
 
-（由于当前版本尚未统一zip格式，请再三确认是否符合格式）
+(As the current version has not yet standardized the zip format, please double-check if it meets the requirements.)
 
-如果未安装前置mod，则会提示：需要安装前置mod：<mod名称>
+If dependence mods are not installed, it will prompt: "dependence mod required: <mod name>."
 
-如果安装了前置mod，但未启用，则会自动启用前置mod
+If dependence mods are installed but not enabled, they will be automatically enabled.
 
-（这里可能会有bug）
-#### delmod
-删除一个mod
+(There might be bugs in this process.)
 
-使用时，会要求输入mod的索引（见showmods）
+### delmod
+Deletes a mod.
 
-请在确认删除的mod名后输入“Confirm”
+When used, it will prompt you to enter the index of the mod (see showmods).
 
-如果本mod是其他mod的前置则会提示无法删除
-#### enablemod
-启用一个mod
+Please enter "Confirm" after confirming the name of the mod to delete.
 
-使用时，会要求输入mod的索引（见showmods）
+If the mod is a dependence for other mods, it will prompt that the mod cannot be deleted.
 
-如果本mod的前置未被启用则会提示：前置mod未启用：<mod名称>
+### enablemod
+Enables a mod.
 
-如果本mod的前置不在数据库中则会提示：前置mod不在数据库中：<mod名称>
+When used, it will prompt you to enter the index of the mod (see showmods).
 
-如确认前置mod安装了但不在数据库中，请使用“loadfromdisc”命令。
-#### disablemod
-禁用一个mod
+If the dependence of the mod are not enabled, it will prompt: "dependence mod not enabled: <mod name>."
 
-使用时，会要求输入mod的索引（见showmods）
+If the dependence of the mod are not in the database, it will prompt: "dependence mod not in the database: <mod name>."
 
-如果本mod是其他mod的前置且那个mod处在启用状态是则会提示：本mod是其他mod的前置：<mod名称>
+If you are sure that the dependence mod is installed but not in the database, please use the "loadfromdisc" command.
 
-禁用的mod的拓展名为：.dll.disabled
-#### showmods
-展示所有的mod列表
+### disablemod
+Disables a mod.
 
-展示的数据有：
-- mod名称
-- mod索引
-- mod介绍
-- mod的前置
-- mod的禁/启用状态
-#### refresh_db
-手动刷新（并重新排序）数据库
+When used, it will prompt you to enter the index of the mod (see showmods).
 
-在遇到bug时请使用本指令
-#### refresh_mod_file_stat
-从磁盘中刷新mod状态
+If the mod is a dependence for other mods and those mods are enabled, it will prompt: "This mod is a dependence for: <mod name>."
 
-如果数据库中mod不存在，则自动删除相关数据
-#### loadfromdisc
-从磁盘中加载mod
-当mod不在数据库中则会自动添加
-#### help
-展示所有指令的用法
-#### exit
-退出并保存数据库
+Disabled mods will have the extension: `.dll.disabled`
+
+### showmods
+Displays a list of all mods.
+
+The displayed data includes:
+
+- Mod name
+- Mod index
+- Mod description
+- Mod dependence 
+- Mod enabled/disabled status
+### refresh_db
+Manually refreshes (and reorders) the database.
+
+Please use this command when encountering bugs.
+
+### refresh_mod_file_stat
+Refreshes the mod status from the disk.
+
+If the mod does not exist in the database, it will automatically delete related data.
+
+### loadfromdisc
+Loads mods from the disk.
+
+Mods that are not in the database will be automatically added.
+
+### help
+Displays the usage of all commands.
+
+### exit
+Exits and saves the database.
