@@ -15,7 +15,7 @@
 
 使用时，会要求输入下载的zip路径。
 
-请保证zip是按照管理器可读样式（see developer's document）
+___**请保证zip是按照管理器可读样式（see developer's document）**___
 
 （由于当前版本尚未统一zip格式，请再三确认是否符合格式）
 
