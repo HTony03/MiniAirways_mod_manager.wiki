@@ -12,7 +12,7 @@ You can download the latest release from the official QQ group/GitHub release .
 
 There are zip and py versions, corresponding to whether you have installed python on your computer or not.
 
-Please ensure that you have installed the BepInEx mod support library before using it.
+Please ensure that you have installed the **BepInEx mod support library** before using it.
 
 You can find the GitHub at: https://github.com/HTony03/MiniAirways_mod_manager/releases
 
@@ -31,6 +31,7 @@ Before using, please ensure that you have installed the following libraries:
 - zipfile
 - platform
 - loggerjava
+
 After installation, directly place MiniAirways_mod_manager.py in the folder where Mini Airways is located and open it.
 
 # **_Cautions_**
