@@ -1,40 +1,82 @@
-Welcome to the MiniAirways_mod_manager wiki!
+# Welcome to MiniAirways_Mod_Manager Document
+# What  is MiniAirways_Mod_Manager？
+The mod manager (also calls MiniAirways_mod_manager) is designed to manage the newly added feature to game MiniAirways: Mods.
 
-# What is MiniAirways_mod_manager?
-This mod manager (also known as MiniAirways_mod_manager) aims to manage the latest added feature in the Mini Airways game: mods.
+This mod manager provides the most basic functions for managing mods: 
 
-The manager can achieve the most basic functions of managing mods:
-- del/add mod
-- active/disable mod
-- Query mod list
-# How to use it?
-You can download the latest release from the official QQ group/GitHub release .
+- deleting mods, 
+- enabling/disabling mods, 
+- querying the list of mods
+Currently, all commands are only compatible with Windows.
 
-There are zip and py versions, corresponding to whether you have installed python on your computer or not.
+Before using the mod manager, please ensure you are in the mod branch.
+```plaintext
+-Right click on "Mini Airways" in your Steam library
+-Choose "Properties"
+-Choose "Beta"
+-Select the "mod_feat" option in the "Options"
+-After selecting, wait for the update to finish.
+```
 
-Please ensure that you have installed the **BepInEx mod support library** before using it.
+# Usage Guide
+You can download the latest release from Github. 
 
-You can find the GitHub at: https://github.com/HTony03/MiniAirways_mod_manager/releases
+There are both zip and py versions, corresponding to the installation status of Python on your machine. 
 
-### 1. Without python installed
+Please make sure you have installed the BepInEx mod support library before using it. (For MiniAirways Playtest)
+
+github：https://github.com/HTony03/MiniAirways_mod_manager/releases
+## Without UI version/Console version
+### 1.python not installed/don’t know how to use pip
 Download the mod manager zip package and open it.
 
-You can find two files/folders, which are:
-![image](https://github.com/HTony03/MiniAirways_mod_manager/assets/80151962/36a90f87-49b4-4b6b-9b48-2b71b5376f53)
-Directly unzip these two files into the folder where Mini Airways is located.
-![image](https://github.com/HTony03/MiniAirways_mod_manager/assets/80151962/6c84d1e5-90f7-403d-8c9a-c7969ef6dd33)
-Double-click to open MiniAirways_mod_manager.exe.
+You can find two files/folders:
 
-### 2. With python installed
+Extract both files directly into the folder where MiniAirways is located.
+
+Double-click MiniAirways_mod_manager.exe to open it.
+### 2.python installed
 Before using, please ensure that you have installed the following libraries:
 - json
-- zipfile
 - platform
 - loggerjava
+- V2：
+- pythonnet
+- pyside6
+- threading
+- V1：
+- zipfile
+After installation is complete, simply place MiniAirways_mod_manager.py in the folder where MiniAirways is located and open it.
+## UI version
+Download the exe version with UI (v0.2.5 or higher is also okay), put the downloaded exe file into the folder where the MiniAirways is located, double-click to open it.
+# NOTES
+If you encounter any issues during use, please attach your log so that we can locate and resolve the problem. 
 
-After installation, directly place MiniAirways_mod_manager.py in the folder where Mini Airways is located and open it.
+If you encounter a program error, please DM HTony03 on Discord or create an issue on GitHub, attaching your log. 
 
-# **_Cautions_**
-In the current version, no log is used to record the program status. If you encounter any problems during use, please take _**a complete screenshot of your usage window**_ to facilitate mod positioning and handling.
+Location of the log:
 
-In case of program errors, please @HTony03 in the QQ group or post an issue on GitHub, _**along with a screenshot of the software**_.
+V1: inside the folder where the manager is located, "MiniAirways_Mod_Manager_log.log" 
+V2: inside the folder where the manager is located, find the "MiniAirways_mod_manager_log" folder, open it, and then find the most recent log.
+
+Log naming: 
+`<month>.<day>_<hour>.<minute>.log `
+(UTC time is used, which is GMT-8 / BJT-8)
+
+ (Sometimes some bugs are fixed, but no new version is released, please try to use the latest development version in the code section on GitHub)
+# Version list
+mod manager V2 : Program reset
+
+`v0.2.5` Updated UI, reset 
+
+`v0.2.1` Fixed minor issues, added addmod, openfolder, modified auto-refresh to new thread 
+
+`v0.0.2`: Reset code
+
+——mod manager V1—— 
+
+`v0.0.2.dev1` (in production) New style commands 
+
+`v0.0.2` Fixed bugs, added log support
+
+`v0.0.1.dev` Completed basic functionality
