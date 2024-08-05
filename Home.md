@@ -1,3 +1,8 @@
+# LATEST DOCUMENT!
+https://docs.qq.com/aio/DYW9Gd1l5VXpMTWJO
+
+
+
 # Welcome to MiniAirways_Mod_Manager Document
 # What  is MiniAirways_Mod_Manager？
 The mod manager (also calls MiniAirways_mod_manager) is designed to manage the newly added feature to game MiniAirways: Mods.
