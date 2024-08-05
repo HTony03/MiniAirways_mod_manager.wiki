@@ -1,3 +1,15 @@
+# V2 note
+mod-manager-v2 does not require any additional processing of dll files.
+
+Make sure the Plugin name you use for dotnet-packaged dll files is unique, and try not to use the following default names: 
+
+MyFirstPlugin 
+
+Avoid using mod names that have already been created by others. 
+
+When updating versions, be sure to change your Plugin Version and strongly recommend adding a version number to the end of the dll file name.
+
+
 # Recognizable ZIP Format
 In the current version, the manager recognizes the following ZIP format:
 ![zip样式](https://github.com/HTony03/MiniAirways_mod_manager/assets/80151962/71be9703-964c-41bc-93f8-aefb35cf5f17)
